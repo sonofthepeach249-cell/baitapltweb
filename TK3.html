@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Bài TK3 - Tính phí vận chuyển</title>
+  </head>
+  <body>
+    <h2>Tính phí vận chuyển</h2>
+
+    <input type="number" id="amount" placeholder="Nhập tổng đơn hàng" />
+    <button onclick="calculate()">Tính</button>
+
+    <p id="result"></p>
+
+    <script>
+      function calculate() {
+        const order = Number(document.getElementById("amount").value);
+        let shipping = order > 50 ? 0 : 5;
+        let total = order + shipping;
+
+        document.getElementById("result").innerText =
+          `Phí vận chuyển: $${shipping} | Tổng thanh toán: $${total}`;
+      }
+    </script>
+  </body>
+</html>
+<hr />
+<button onclick="location.href = 'index.html'">⬅ Quay về trang chủ</button>

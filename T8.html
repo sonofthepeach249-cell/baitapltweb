@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Bài T8 - Bảng cửu chương</title>
+  </head>
+  <body>
+    <h2>Bảng cửu chương 7</h2>
+    <div id="table"></div>
+
+    <script>
+      const number = 7;
+      let output = "";
+
+      for (let i = 1; i <= 10; i++) {
+        output += `${number} x ${i} = ${number * i}<br>`;
+      }
+
+      document.getElementById("table").innerHTML = output;
+    </script>
+  </body>
+</html>
+<hr />
+<button onclick="location.href = 'index.html'">⬅ Quay về trang chủ</button>

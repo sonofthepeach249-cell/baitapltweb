@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Bài TK8 - Hex sang RGB</title>
+  </head>
+  <body>
+    <h2>Chuyển Hex sang RGB</h2>
+
+    <input type="text" id="hex" placeholder="#FF0000" />
+    <button onclick="convert()">Chuyển đổi</button>
+
+    <p id="result"></p>
+
+    <script>
+      function convert() {
+        let hex = document.getElementById("hex").value.replace("#", "");
+
+        let r = parseInt(hex.substring(0, 2), 16);
+        let g = parseInt(hex.substring(2, 4), 16);
+        let b = parseInt(hex.substring(4, 6), 16);
+
+        document.getElementById("result").innerText =
+          `RGB: rgb(${r}, ${g}, ${b})`;
+      }
+    </script>
+  </body>
+</html>
+<hr />
+<button onclick="location.href = 'index.html'">⬅ Quay về trang chủ</button>

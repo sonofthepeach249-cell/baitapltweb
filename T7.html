@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Bài T7 - Tính tổng mảng</title>
+  </head>
+  <body>
+    <h2>Tính tổng mảng</h2>
+    <p id="result"></p>
+
+    <script>
+      const numbers = [1, 5, 10, 2];
+      let sum = 0;
+
+      for (let i = 0; i < numbers.length; i++) {
+        sum += numbers[i];
+      }
+
+      document.getElementById("result").innerText =
+        "Tổng các phần tử trong mảng là: " + sum;
+    </script>
+  </body>
+</html>
+<hr />
+<button onclick="location.href = 'index.html'">⬅ Quay về trang chủ</button>

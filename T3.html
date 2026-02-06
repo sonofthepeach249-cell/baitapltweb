@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Bài T3 - Lọc danh sách</title>
+  </head>
+  <body>
+    <h2>Lọc danh sách</h2>
+
+    <input
+      type="text"
+      id="search"
+      placeholder="Nhập từ khóa..."
+      onkeyup="filterList()"
+    />
+
+    <ul id="list">
+      <li>Táo</li>
+      <li>Chuối</li>
+      <li>Cam</li>
+      <li>Xoài</li>
+      <li>Dưa hấu</li>
+    </ul>
+
+    <script>
+      function filterList() {
+        const keyword = document.getElementById("search").value.toLowerCase();
+        const items = document.querySelectorAll("#list li");
+
+        items.forEach((item) => {
+          const text = item.textContent.toLowerCase();
+          item.style.display = text.includes(keyword) ? "" : "none";
+        });
+      }
+    </script>
+  </body>
+</html>
+<hr />
+<button onclick="location.href = 'index.html'">⬅ Quay về trang chủ</button>
